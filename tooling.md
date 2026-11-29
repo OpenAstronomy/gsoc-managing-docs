@@ -10,3 +10,8 @@ To manage the GSoC participation we use a set of tools
 - Google drive for old documents
 - Mastodon for advertising: [@openastronomy@floss.social](https://floss.social/@openastronomy)
 - Matrix GSoC admin channel (private)
+
+
+## Google email
+
+The OA² get access to the inbox [through delegation](https://knowledge.workspace.google.com/admin/users/delegate-a-users-email-address#let_users_delegate_email).
